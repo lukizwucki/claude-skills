@@ -1,6 +1,7 @@
 ---
 name: systematic-debugging
 description: Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+disable-model-invocation: true
 ---
 
 # Systematic Debugging
@@ -174,7 +175,7 @@ You MUST complete each phase before proceeding to the next.
    - Automated test if possible
    - One-off test script if no framework
    - MUST have before fixing
-   - Use the `superpowers:test-driven-development` skill for writing proper failing tests
+   - Write the test first and watch it fail for the right reason
 
 2. **Implement Single Fix**
    - Address the root cause identified
@@ -186,7 +187,7 @@ You MUST complete each phase before proceeding to the next.
    - Test passes now?
    - No other tests broken?
    - Issue actually resolved?
-   - Use the `superpowers:verification-before-completion` skill before claiming success
+   - Run the tests and read the output before claiming success
 
 4. **If Fix Doesn't Work**
    - STOP
