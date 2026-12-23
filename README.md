@@ -1,20 +1,9 @@
 # claude-skills
 
-## Enthaltene Skills
+Skills, die in allen Claude-Code-Projekten verfügbar sind. Bewusst wenige: Projektregeln gehören in die `CLAUDE.md` des jeweiligen Projekts, Projekt-Skills nach `.claude/skills/`.
 
-Die Skills `systematic-debugging`, `verification-before-completion`, `brainstorming`, `writing-plans` und `writing-skills` stammen aus [obra/superpowers](https://github.com/obra/superpowers) (Commit `2ce8aa1`, MIT-Lizenz, © Jesse Vincent). Lizenztext: [skills/SUPERPOWERS-LICENSE](skills/SUPERPOWERS-LICENSE).
+| Skill | Verwendung | Herkunft |
+|---|---|---|
+| [systematic-debugging](skills/systematic-debugging) | Nur auf Aufruf: `/systematic-debugging` bei hartnäckigen Bugs | obra/superpowers, angepasst |
 
-Der Skill `caveman` stammt aus [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) (Commit `2e068f7`, Apache-2.0, © Julius Brussee). Lizenztext: [skills/CAVEMAN-LICENSE](skills/CAVEMAN-LICENSE), Hinweise: [skills/CAVEMAN-NOTICE](skills/CAVEMAN-NOTICE).
-
-Die Skills `claude-automation-recommender` (Plugin `claude-code-setup`) und `frontend-design` (Plugin `frontend-design`) stammen von [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) (Commit `a7ba5b9`, Apache-2.0, © Anthropic). Lizenztext: [skills/ANTHROPIC-PLUGINS-LICENSE](skills/ANTHROPIC-PLUGINS-LICENSE).
-
-| Skill | Herkunft |
-|---|---|
-| [systematic-debugging](skills/systematic-debugging) | obra/superpowers |
-| [verification-before-completion](skills/verification-before-completion) | obra/superpowers |
-| [brainstorming](skills/brainstorming) | obra/superpowers |
-| [writing-plans](skills/writing-plans) | obra/superpowers |
-| [writing-skills](skills/writing-skills) | obra/superpowers |
-| [caveman](skills/caveman) | JuliusBrussee/caveman |
-| [claude-automation-recommender](skills/claude-automation-recommender) | anthropics/claude-plugins-official (claude-code-setup) |
-| [frontend-design](skills/frontend-design) | anthropics/claude-plugins-official (frontend-design) |
+`systematic-debugging` stammt aus [obra/superpowers](https://github.com/obra/superpowers) (Commit `2ce8aa1`, MIT-Lizenz, © Jesse Vincent). Geändert: startet nicht mehr von selbst, Verweise auf nicht installierte Skills ersetzt. Lizenztext: [skills/SUPERPOWERS-LICENSE](skills/SUPERPOWERS-LICENSE).
